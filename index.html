@@ -1,57 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/main.css">
-    <link rel="stylesheet" href="./css/responsive.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>PRODUCTS PAGE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Products Page</title>
 </head>
+<body>
 <header>
     <nav>
-        <ul>
+        <ul class="menu">
             <li>Inicio</li>
-            <li>Producto</li>
+            <li>Productos</li>
             <li>Soporte</li>
             <li>Conócenos</li>
         </ul>
     </nav>
 </header>
-<body>
-    <main>
-        <div>
-            <img src="./img/Zapatilla1.png" alt="Producto">
-            <h2>Zapatillas Heretics</h2>
-            <p>Zapatillas nuevas de altísimo rango, con un diseño epetaculá.</p>
-            <div>
-                <i></i>
-                <p>120</p>
-            </div>
-        </div>
-        <div>
-            <img src="./img/Zapatilla2.png" alt="Producto">
-            <h2>Zapatillas G2 Firenze</h2>
-            <p>Zapatillas nuevas de altísimo rango, con un diseño epetaculá.</p>
-            <div>
-                <i></i>
-                <p>90</p>
-            </div>
-        </div>
-        <div>
-            <img src="./img/Zapatilla3.png" alt="Producto">
-            <h2>Zapatillas Fnatic</h2>
-            <p>Zapatillas nuevas de altísimo rango, con un diseño epetaculá.</p>
-            <div>
-                <i></i>
-                <p>20</p>
-            </div>
-        </div>
-    </main>
-    
-    
+
+<main class="productos">
+    <article class="producto">
+        <img src="./img/Zapatilla1.png" alt="Zapatillas Heretics">
+        <h2>Zapatillas Heretics</h2>
+        <p>Zapatillas nuevas de altísimo rango, con un diseño espectacular.</p>
+        <div class="precio">$120</div>
+    </article>
+    <article class="producto">
+        <img src="./img/Zapatilla2.png" alt="Zapatillas G2 Firenze">
+        <h2>Zapatillas G2 Firenze</h2>
+        <p>Zapatillas nuevas de altísimo rango, con un diseño espectacular.</p>
+        <div class="precio">$90</div>
+    </article>
+
+    <article class="producto">
+        <img src="./img/Zapatilla3.png" alt="Zapatillas Fnatic">
+        <h2>Zapatillas Fnatic</h2>
+        <p>Zapatillas nuevas de altísimo rango, con un diseño espectacular.</p>
+        <div class="precio">$20</div>
+    </article>
+</main>
 </body>
 </html>
