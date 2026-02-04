@@ -1,0 +1,32 @@
+
+@media (orientation: landscape){
+    .hamburguesa {
+    display: none;
+    }
+    nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+    .menu{
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    list-style: none;
+}
+.menu li {
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+    .productos {
+        display: flex;
+        flex-direction:row;
+        align-items: center;
+        overflow-x: auto;
+        gap: 1.5rem;
+        padding: 40px 20px;
+    }
+}
+
